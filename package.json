@@ -28,7 +28,8 @@
     "lint": "npx eslint ./src"
   },
   "exports": {
-    ".": "./dist/index.js"
+    ".": "./dist/index.js",
+    "./crypto/random": "./dist/crypto/random.js"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
