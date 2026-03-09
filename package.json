@@ -29,7 +29,8 @@
   },
   "exports": {
     ".": "./dist/index.js",
-    "./crypto/random": "./dist/crypto/random.js"
+    "./crypto/*": "./dist/crypto/*.js",
+    "./auth/*": "./dist/auth/*.js"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
