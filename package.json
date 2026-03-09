@@ -1,0 +1,43 @@
+{
+  "name": "nodejshare",
+  "version": "1.0.0",
+  "description": "Node.js shared library for internal software development",
+  "keywords": [
+    "pkce",
+    "oauth2",
+    "oidc",
+    "nodejs"
+  ],
+  "homepage": "https://github.com/it-office-mikroskil/nodejshare#readme",
+  "bugs": {
+    "url": "https://github.com/it-office-mikroskil/nodejshare/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/it-office-mikroskil/nodejshare.git"
+  },
+  "license": "MIT",
+  "author": "Dhean Kasanda <locked.kasanda@gmail.com>",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "format": "npx prettier ./src --write",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lint": "npx eslint ./src"
+  },
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^25.3.5",
+    "eslint": "^10.0.3",
+    "eslint-config-xo": "^0.50.0",
+    "globals": "^17.4.0",
+    "prettier": "3.8.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.56.1"
+  }
+}
