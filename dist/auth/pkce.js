@@ -1,6 +1,6 @@
 import { generateRandomString } from "../crypto/random.js";
-import { getCrypto } from "../crypto/index.js";
 import { base64urlEncode } from "../crypto/base64.js";
+import { sha256 } from "js-sha256";
 export async function generatePkceCodePair(length = 43, method = "S256") {
     const codeVerifier = await generatePkceCodeVerifier(length);
     return {
@@ -16,14 +16,13 @@ export async function generatePkceCodeVerifier(length = 43) {
     return await generateRandomString(length);
 }
 export async function generatePkceCodeChallenge(code_verifier, method = "S256") {
-    if (method === "plain") {
+    if (method === "plain")
         return code_verifier;
-    }
     if (method !== "S256") {
         throw new Error(`Unsupported PKCE challenge method: ${method}`);
     }
-    const buffer = await (await getCrypto()).subtle.digest("SHA-256", new TextEncoder().encode(code_verifier));
-    return base64urlEncode(buffer);
+    const hash = sha256.array(code_verifier);
+    return base64urlEncode(new Uint8Array(hash));
 }
 export async function verifyPkceCode(code_verifier, code_challenge, method = "S256") {
     const compare = await generatePkceCodeChallenge(code_verifier, method);
