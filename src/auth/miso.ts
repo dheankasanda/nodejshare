@@ -5,7 +5,7 @@ export async function authenticate(
   target_url: string,
   client_id: string,
   redirect_uri: string,
-  scopes: string[],
+  scopes: string,
   url_params: URLSearchParams | null = null,
 ) {
   const state = await generateRandomString(43);
@@ -34,7 +34,7 @@ export async function authenticate(
   url_params.append("nonce", nonce);
   url_params.append("code_challenge", pkceChallengeCodePair.code_challenge);
   url_params.append("code_challenge_method", "S256");
-  url_params.append("scope", scopes.join(" "));
+  url_params.append("scope", scopes);
 
   window.location.href = `${target_url}?${url_params.toString()}`;
 }
