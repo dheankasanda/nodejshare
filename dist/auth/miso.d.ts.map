@@ -1,1 +1,1 @@
-{"version":3,"file":"miso.d.ts","sourceRoot":"","sources":["../../src/auth/miso.ts"],"names":[],"mappings":"AAGA,wBAAsB,YAAY,CAChC,UAAU,EAAE,MAAM,EAClB,SAAS,EAAE,MAAM,EACjB,YAAY,EAAE,MAAM,EACpB,MAAM,EAAE,MAAM,EAAE,EAChB,UAAU,GAAE,eAAe,GAAG,IAAW,iBA+B1C"}
+{"version":3,"file":"miso.d.ts","sourceRoot":"","sources":["../../src/auth/miso.ts"],"names":[],"mappings":"AAGA,wBAAsB,YAAY,CAChC,UAAU,EAAE,MAAM,EAClB,SAAS,EAAE,MAAM,EACjB,YAAY,EAAE,MAAM,EACpB,MAAM,EAAE,MAAM,EACd,UAAU,GAAE,eAAe,GAAG,IAAW,iBA+B1C"}

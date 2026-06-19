@@ -20,7 +20,7 @@ export async function authenticate(target_url, client_id, redirect_uri, scopes, 
     url_params.append("nonce", nonce);
     url_params.append("code_challenge", pkceChallengeCodePair.code_challenge);
     url_params.append("code_challenge_method", "S256");
-    url_params.append("scope", scopes.join(" "));
+    url_params.append("scope", scopes);
     window.location.href = `${target_url}?${url_params.toString()}`;
 }
 //# sourceMappingURL=miso.js.map
